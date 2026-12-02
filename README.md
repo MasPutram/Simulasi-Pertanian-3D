@@ -93,3 +93,19 @@ Hasilnya ada di folder `Build/Windows/`.
 | Uncommon | Jagung | 35 detik | 30 | 65 |
 | Rare | Labu | 50 detik | 70 | 150 |
 | Legendary | Semangka | 80 detik | 250 | 600 |
+
+---
+
+## Kredit Audio
+
+Semua audio berlisensi **CC0 1.0** (domain publik).
+
+| File | Sumber | Lisensi |
+|---|---|---|
+| `bgm.wav` | "Joy Ride" oleh Alex McCulloch (Pro Sensory), [OpenGameArt](https://opengameart.org/content/joy-ride) | CC0 |
+| `sfx_click.ogg` | `switch_001` dari [Interface Sounds](https://kenney.nl/assets/interface-sounds), Kenney | CC0 |
+| `sfx_buy.ogg` | `confirmation_001` dari [Interface Sounds](https://kenney.nl/assets/interface-sounds), Kenney | CC0 |
+| `sfx_harvest.ogg` | `maximize_006` dari [Interface Sounds](https://kenney.nl/assets/interface-sounds), Kenney | CC0 |
+| `sfx_plant.ogg` | `cloth2` dari [RPG Audio](https://kenney.nl/assets/rpg-audio), Kenney | CC0 |
+
+Suara siram dibuat langsung oleh kode (`AudioManager.cs`).
